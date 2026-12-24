@@ -9,6 +9,23 @@ This repository holds no application code. It is a directory of small YAML items
 permanent UIDs, validated by `tl check`. Consumers import it under a namespace and
 reference its requirements as `slsa:SR-0003`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a requirement:** find its name (`attrs.source_ref`) in the
+  [SLSA v1.2 specification](https://slsa.dev/spec/v1.2/).
+- **Sharing your copy:** the requirement text is under CC BY 4.0. Keep the attribution in
+  [NOTICE](NOTICE).
+
 ## Status
 
 This is the **SLSA v1.2** edition —
